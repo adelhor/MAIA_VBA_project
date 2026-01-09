@@ -1,4 +1,4 @@
-# AHoron – Excel VBA Automation Toolkit
+# MAIA Mercer AI Academy – Excel VBA Automation Toolkit
 
 AHoron is a production-grade Microsoft Excel automation project written in VBA.  
 It was created to eliminate repetitive manual work, reduce human error, and accelerate operational data processing in Excel-based workflows.
