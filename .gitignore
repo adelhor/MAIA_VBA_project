@@ -1,0 +1,21 @@
+# Excel temporary files
+~$*.xls*
+*.tmp
+*.bak
+
+# Office autosave
+*.asd
+*.wbk
+
+# VBA compiled artifacts
+*.exd
+
+# Windows junk
+Thumbs.db
+Desktop.ini
+
+# Mac junk
+.DS_Store
+
+# Excel lock files
+~$*.xlsm
